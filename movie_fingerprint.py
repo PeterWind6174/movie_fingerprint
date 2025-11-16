@@ -5,7 +5,7 @@ import os
 # ================= 配置区（按需修改） =================
 
 # 输入视频路径
-VIDEO_PATH = "01.mkv"
+VIDEO_PATH = "movie.mkv"
 
 # 指纹图输出路径
 OUTPUT_FINGERPRINT_PATH = "output/fingerprint.png"
